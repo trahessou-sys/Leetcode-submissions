@@ -642,6 +642,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2243-calculate-digit-sum-of-a-string) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2390-removing-stars-from-a-string) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -721,6 +722,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0977-squares-of-a-sorted-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0977-squares-of-a-sorted-array) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1679-max-number-of-k-sum-pairs) | Medium |
 | [1768-merge-strings-alternately](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1768-merge-strings-alternately) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
