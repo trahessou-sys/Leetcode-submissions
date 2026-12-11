@@ -5,7 +5,7 @@ class Solution {
 
         for (int x : nums) {
             if (!occu.containsKey(x)) {
-                temp.add(x);                 // première apparition
+                temp.add(x);                 
             }
             occu.put(x, occu.getOrDefault(x, 0) + 1);
         }
@@ -35,6 +35,4 @@ class Solution {
         }
     }
 
-    
-    
 }
