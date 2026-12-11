@@ -88,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1920-build-array-from-permutation](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1920-build-array-from-permutation) | Easy |
 | [1929-concatenation-of-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1929-concatenation-of-array) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2215-find-the-difference-of-two-arrays) | Easy |
+| [2256-minimum-average-difference](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2352-equal-row-and-column-pairs) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2558-take-gifts-from-the-richest-pile) | Easy |
@@ -499,6 +500,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1004-max-consecutive-ones-iii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1004-max-consecutive-ones-iii) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1480-running-sum-of-1d-array) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1732-find-the-highest-altitude) | Easy |
+| [2256-minimum-average-difference](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2485-find-the-pivot-integer](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2485-find-the-pivot-integer) | Easy |
 ## Queue
 | Problem Name | Difficulty |
