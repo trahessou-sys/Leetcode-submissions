@@ -29,6 +29,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0075-sort-colors](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0075-sort-colors) | Medium |
 | [0078-subsets](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0088-merge-sorted-array) | Easy |
+| [0090-subsets-ii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0090-subsets-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0108-convert-sorted-array-to-binary-search-tree) | Easy |
@@ -106,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0040-combination-sum-ii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0040-combination-sum-ii) | Medium |
 | [0046-permutations](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0046-permutations/) | Medium |
 | [0078-subsets](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0090-subsets-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0257-binary-tree-paths) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
@@ -176,6 +178,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0067-add-binary](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0067-add-binary) | Easy |
 | [0078-subsets](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0078-subsets/) | Medium |
+| [0090-subsets-ii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0136-single-number) | Easy |
 | [0231-power-of-two](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0231-power-of-two) | Easy |
 | [0268-missing-number](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0268-missing-number) | Easy |
