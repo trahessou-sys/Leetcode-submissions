@@ -88,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1920-build-array-from-permutation](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1920-build-array-from-permutation) | Easy |
 | [1929-concatenation-of-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1929-concatenation-of-array) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2215-find-the-difference-of-two-arrays) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2352-equal-row-and-column-pairs) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2558-take-gifts-from-the-richest-pile) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) | Easy |
@@ -376,6 +377,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1657-determine-if-two-strings-are-close](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1657-determine-if-two-strings-are-close) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1679-max-number-of-k-sum-pairs) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2215-find-the-difference-of-two-arrays) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2352-equal-row-and-column-pairs) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3483-unique-3-digit-even-numbers) | Easy |
 ## Heap (Priority Queue)
@@ -538,6 +540,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1920-build-array-from-permutation](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1920-build-array-from-permutation) | Easy |
 | [1929-concatenation-of-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1929-concatenation-of-array) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2243-calculate-digit-sum-of-a-string) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2352-equal-row-and-column-pairs) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2390-removing-stars-from-a-string) | Medium |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2558-take-gifts-from-the-richest-pile) | Easy |
