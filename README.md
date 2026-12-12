@@ -99,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3665-twisted-mirror-path-count](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3665-twisted-mirror-path-count) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3693-climbing-stairs-ii) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3727-maximum-alternating-sum-of-squares) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3736-minimum-moves-to-equal-array-elements-iii) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -340,6 +341,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0605-can-place-flowers](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0605-can-place-flowers) | Easy |
 | [0621-task-scheduler](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0621-task-scheduler/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3727-maximum-alternating-sum-of-squares) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -456,6 +458,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2485-find-the-pivot-integer](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2485-find-the-pivot-integer) | Easy |
 | [3360-stone-removal-game](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3360-stone-removal-game/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3736-minimum-moves-to-equal-array-elements-iii) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -589,6 +592,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1657-determine-if-two-strings-are-close](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1657-determine-if-two-strings-are-close) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1679-max-number-of-k-sum-pairs) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3727-maximum-alternating-sum-of-squares) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
