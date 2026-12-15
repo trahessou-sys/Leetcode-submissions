@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0045-jump-game-ii) | Medium |
 | [0046-permutations](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0049-group-anagrams) | Medium |
+| [0056-merge-intervals](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0056-merge-intervals/) | Medium |
 | [0057-insert-interval](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0057-insert-interval/) | Medium |
 | [0066-plus-one](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0066-plus-one) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0074-search-a-2d-matrix) | Medium |
@@ -524,6 +525,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0056-merge-intervals](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0075-sort-colors) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
@@ -573,6 +575,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0016-3sum-closest](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0016-3sum-closest) | Medium |
 | [0018-4sum](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0018-4sum) | Medium |
 | [0049-group-anagrams](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0049-group-anagrams) | Medium |
+| [0056-merge-intervals](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0075-sort-colors) | Medium |
 | [0088-merge-sorted-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0088-merge-sorted-array) | Easy |
 | [0169-majority-element](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0169-majority-element) | Easy |
