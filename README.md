@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0045-jump-game-ii](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0045-jump-game-ii) | Medium |
 | [0046-permutations](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0046-permutations/) | Medium |
 | [0049-group-anagrams](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0049-group-anagrams) | Medium |
+| [0057-insert-interval](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0057-insert-interval/) | Medium |
 | [0066-plus-one](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0066-plus-one) | Easy |
 | [0074-search-a-2d-matrix](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0074-search-a-2d-matrix) | Medium |
 | [0075-sort-colors](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0075-sort-colors) | Medium |
