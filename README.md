@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0643-maximum-average-subarray-i](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0643-maximum-average-subarray-i) | Easy |
 | [0645-set-mismatch](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0645-set-mismatch) | Easy |
 | [0682-baseball-game](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0682-baseball-game) | Easy |
+| [0695-max-area-of-island](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0695-max-area-of-island/) | Medium |
 | [0704-binary-search](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0704-binary-search) | Easy |
 | [0724-find-pivot-index](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0724-find-pivot-index) | Easy |
 | [0735-asteroid-collision](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0735-asteroid-collision) | Medium |
@@ -216,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0226-invert-binary-tree](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0226-invert-binary-tree) | Easy |
 | [0404-sum-of-left-leaves](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0404-sum-of-left-leaves) | Easy |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0429-n-ary-tree-level-order-traversal) | Medium |
+| [0695-max-area-of-island](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0695-max-area-of-island/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1448-count-good-nodes-in-binary-tree) | Medium |
 ## Bubble Sort
 | Problem Name | Difficulty |
@@ -271,6 +273,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0572-subtree-of-another-tree](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0572-subtree-of-another-tree) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0589-n-ary-tree-preorder-traversal) | Easy |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0590-n-ary-tree-postorder-traversal) | Easy |
+| [0695-max-area-of-island](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0695-max-area-of-island/) | Medium |
 | [0872-leaf-similar-trees](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0872-leaf-similar-trees) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0897-increasing-order-search-tree) | Easy |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1448-count-good-nodes-in-binary-tree) | Medium |
@@ -471,6 +474,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0036-valid-sudoku) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0074-search-a-2d-matrix) | Medium |
 | [0200-number-of-islands](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0200-number-of-islands/) | Medium |
+| [0695-max-area-of-island](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0695-max-area-of-island/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2352-equal-row-and-column-pairs) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/3665-twisted-mirror-path-count) | Medium |
 ## Memoization
@@ -749,6 +753,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0128-longest-consecutive-sequence) | Medium |
 | [0200-number-of-islands](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0200-number-of-islands/) | Medium |
+| [0695-max-area-of-island](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0695-max-area-of-island/) | Medium |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
