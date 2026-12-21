@@ -92,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1732-find-the-highest-altitude](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1732-find-the-highest-altitude) | Easy |
 | [1920-build-array-from-permutation](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1920-build-array-from-permutation) | Easy |
 | [1929-concatenation-of-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1929-concatenation-of-array) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2215-find-the-difference-of-two-arrays) | Easy |
 | [2256-minimum-average-difference](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -491,6 +492,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0496-next-greater-element-i](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0496-next-greater-element-i) | Easy |
 | [0739-daily-temperatures](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0739-daily-temperatures) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -633,6 +635,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0897-increasing-order-search-tree](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/0897-increasing-order-search-tree) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1441-build-an-array-with-stack-operations) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/trahessou-sys/Leetcode-submissions/tree/main/2390-removing-stars-from-a-string) | Medium |
 ## String
 | Problem Name | Difficulty |
